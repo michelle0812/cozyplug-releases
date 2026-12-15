@@ -1,23 +1,23 @@
 {
-  "version": "1.2.5",
-  "tag": "v1.2.5",
-  "releasedAt": "2026-12-15T03:31:43Z",
-  "notes": "比照額度面板補齊自動更新：啟動時主動檢查更新、底列右下新增更新狀態按鈕（有新版亮黃燈提醒）、下載與安裝時顯示進度視窗；修復離線插座 mDNS 查詢阻塞更新檢查逾時問題。",
+  "version": "1.2.6",
+  "tag": "v1.2.6",
+  "releasedAt": "2026-12-15T12:13:16Z",
+  "notes": "新增跨網段 SSH 隧道開關（動態依 MAC 查址、獨立程序群組收乾淨、休眠喚醒自動重連）；標題列比照額度面板加入設定齒輪、隱藏與結束按鈕；對齊 4 秒在線更新節拍；全離線改顯示 — W 灰燈；打包自動寫入專屬 Mach-O LC_UUID 避免與額度面板碰撞區域網路權限。",
   "dmg": {
-    "url": "https://github.com/michelle0812/cozyplug-releases/releases/download/v1.2.5/CozyPlug-1.2.5-arm64.dmg",
-    "size": 105449435,
-    "sha256": "824910e3eae3b52ea886f17098608f986bc63285bce69cc33fe0874384bf7533"
+    "url": "https://github.com/michelle0812/cozyplug-releases/releases/download/v1.2.6/CozyPlug-1.2.6-arm64.dmg",
+    "size": 105463656,
+    "sha256": "ac1e40d36521497b4751f924e8d190dcbb668f84db37515fe4b496545d21416a"
   },
   "dmgs": {
     "arm64": {
-      "url": "https://github.com/michelle0812/cozyplug-releases/releases/download/v1.2.5/CozyPlug-1.2.5-arm64.dmg",
-      "size": 105449435,
-      "sha256": "824910e3eae3b52ea886f17098608f986bc63285bce69cc33fe0874384bf7533"
+      "url": "https://github.com/michelle0812/cozyplug-releases/releases/download/v1.2.6/CozyPlug-1.2.6-arm64.dmg",
+      "size": 105463656,
+      "sha256": "ac1e40d36521497b4751f924e8d190dcbb668f84db37515fe4b496545d21416a"
     },
     "x64": {
-      "url": "https://github.com/michelle0812/cozyplug-releases/releases/download/v1.2.5/CozyPlug-1.2.5-x64.dmg",
-      "size": 114937428,
-      "sha256": "bfed4f0c7aaa7d015002dce1b93e1b425cd2492f25ff30879aa616db68a3d530"
+      "url": "https://github.com/michelle0812/cozyplug-releases/releases/download/v1.2.6/CozyPlug-1.2.6-x64.dmg",
+      "size": 114947637,
+      "sha256": "83741512f94cca0918f69852e50a7f1d21034cbcde2e81b2c17fa3253218527d"
     }
   }
 }
