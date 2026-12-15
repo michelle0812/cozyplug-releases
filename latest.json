@@ -1,23 +1,23 @@
 {
-  "version": "1.2.4",
-  "tag": "v1.2.4",
-  "releasedAt": "2026-12-15T03:17:41Z",
-  "notes": "改用 macOS 原生視窗拖曳以支援邊緣與面板吸附對齊；標題列新增完整／精簡模式切換鈕；底列右側顯示 arm／Intel 架構與版本標籤。",
+  "version": "1.2.5",
+  "tag": "v1.2.5",
+  "releasedAt": "2026-12-15T03:31:43Z",
+  "notes": "比照額度面板補齊自動更新：啟動時主動檢查更新、底列右下新增更新狀態按鈕（有新版亮黃燈提醒）、下載與安裝時顯示進度視窗；修復離線插座 mDNS 查詢阻塞更新檢查逾時問題。",
   "dmg": {
-    "url": "https://github.com/michelle0812/cozyplug-releases/releases/download/v1.2.4/CozyPlug-1.2.4-arm64.dmg",
-    "size": 105450359,
-    "sha256": "97261a93caef0b554588f61aed73cb553091744cdd0bf1989e89c2e0b2895931"
+    "url": "https://github.com/michelle0812/cozyplug-releases/releases/download/v1.2.5/CozyPlug-1.2.5-arm64.dmg",
+    "size": 105449435,
+    "sha256": "824910e3eae3b52ea886f17098608f986bc63285bce69cc33fe0874384bf7533"
   },
   "dmgs": {
     "arm64": {
-      "url": "https://github.com/michelle0812/cozyplug-releases/releases/download/v1.2.4/CozyPlug-1.2.4-arm64.dmg",
-      "size": 105450359,
-      "sha256": "97261a93caef0b554588f61aed73cb553091744cdd0bf1989e89c2e0b2895931"
+      "url": "https://github.com/michelle0812/cozyplug-releases/releases/download/v1.2.5/CozyPlug-1.2.5-arm64.dmg",
+      "size": 105449435,
+      "sha256": "824910e3eae3b52ea886f17098608f986bc63285bce69cc33fe0874384bf7533"
     },
     "x64": {
-      "url": "https://github.com/michelle0812/cozyplug-releases/releases/download/v1.2.4/CozyPlug-1.2.4-x64.dmg",
-      "size": 114942206,
-      "sha256": "6ffaa9a6f06c38813bf07df281750cf36589197c3962b3de442a96147a20eb2f"
+      "url": "https://github.com/michelle0812/cozyplug-releases/releases/download/v1.2.5/CozyPlug-1.2.5-x64.dmg",
+      "size": 114937428,
+      "sha256": "bfed4f0c7aaa7d015002dce1b93e1b425cd2492f25ff30879aa616db68a3d530"
     }
   }
 }
