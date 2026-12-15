@@ -1,23 +1,23 @@
 {
-  "version": "1.2.3",
-  "tag": "v1.2.3",
-  "releasedAt": "2026-11-17T11:20:12Z",
-  "notes": "底列改放「家／學校／全部」分頁，騰出空間讓 1～6 號一次放得下；修掉面板四角透出的藍色。",
+  "version": "1.2.4",
+  "tag": "v1.2.4",
+  "releasedAt": "2026-12-15T03:17:41Z",
+  "notes": "改用 macOS 原生視窗拖曳以支援邊緣與面板吸附對齊；標題列新增完整／精簡模式切換鈕；底列右側顯示 arm／Intel 架構與版本標籤。",
   "dmg": {
-    "url": "https://github.com/michelle0812/cozyplug-releases/releases/download/v1.2.3/CozyPlug-1.2.3-arm64.dmg",
-    "size": 105450326,
-    "sha256": "eb5a82b26fc2da1abe6c8aa9c808d21b65b40f23f6528664dbfc5a702ad26827"
+    "url": "https://github.com/michelle0812/cozyplug-releases/releases/download/v1.2.4/CozyPlug-1.2.4-arm64.dmg",
+    "size": 105450359,
+    "sha256": "97261a93caef0b554588f61aed73cb553091744cdd0bf1989e89c2e0b2895931"
   },
   "dmgs": {
     "arm64": {
-      "url": "https://github.com/michelle0812/cozyplug-releases/releases/download/v1.2.3/CozyPlug-1.2.3-arm64.dmg",
-      "size": 105450326,
-      "sha256": "eb5a82b26fc2da1abe6c8aa9c808d21b65b40f23f6528664dbfc5a702ad26827"
+      "url": "https://github.com/michelle0812/cozyplug-releases/releases/download/v1.2.4/CozyPlug-1.2.4-arm64.dmg",
+      "size": 105450359,
+      "sha256": "97261a93caef0b554588f61aed73cb553091744cdd0bf1989e89c2e0b2895931"
     },
     "x64": {
-      "url": "https://github.com/michelle0812/cozyplug-releases/releases/download/v1.2.3/CozyPlug-1.2.3-x64.dmg",
-      "size": 114941473,
-      "sha256": "0632fc8d1a31d1ba89734520beece278cadcd03d3c204bcee08e9e3b7af0292c"
+      "url": "https://github.com/michelle0812/cozyplug-releases/releases/download/v1.2.4/CozyPlug-1.2.4-x64.dmg",
+      "size": 114942206,
+      "sha256": "6ffaa9a6f06c38813bf07df281750cf36589197c3962b3de442a96147a20eb2f"
     }
   }
 }
