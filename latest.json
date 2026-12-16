@@ -1,23 +1,23 @@
 {
-  "version": "1.2.6",
-  "tag": "v1.2.6",
-  "releasedAt": "2026-12-15T12:13:16Z",
-  "notes": "新增跨網段 SSH 隧道開關（動態依 MAC 查址、獨立程序群組收乾淨、休眠喚醒自動重連）；標題列比照額度面板加入設定齒輪、隱藏與結束按鈕；對齊 4 秒在線更新節拍；全離線改顯示 — W 灰燈；打包自動寫入專屬 Mach-O LC_UUID 避免與額度面板碰撞區域網路權限。",
+  "version": "1.2.7",
+  "tag": "v1.2.7",
+  "releasedAt": "2026-12-16T00:49:00Z",
+  "notes": "修正：面板所在網段查不到的插座（例：在學校時家裡那幾台）會塞住名稱查詢，讓同網段插座（例：學校 3 號）一直顯示無法控制。現在會記住通過 MAC 驗證的 IP（存在 resolved-ips.json），重開 App 立刻上線；查不到的插座冷卻 60 秒再查、同時最多查 2 個。",
   "dmg": {
-    "url": "https://github.com/michelle0812/cozyplug-releases/releases/download/v1.2.6/CozyPlug-1.2.6-arm64.dmg",
-    "size": 105463656,
-    "sha256": "ac1e40d36521497b4751f924e8d190dcbb668f84db37515fe4b496545d21416a"
+    "url": "https://github.com/michelle0812/cozyplug-releases/releases/download/v1.2.7/CozyPlug-1.2.7-arm64.dmg",
+    "size": 105431292,
+    "sha256": "b0c4e92dca9ec884763f612cb29e618e3a2a00b9c6c52ab50f6ac4ea93575fcd"
   },
   "dmgs": {
     "arm64": {
-      "url": "https://github.com/michelle0812/cozyplug-releases/releases/download/v1.2.6/CozyPlug-1.2.6-arm64.dmg",
-      "size": 105463656,
-      "sha256": "ac1e40d36521497b4751f924e8d190dcbb668f84db37515fe4b496545d21416a"
+      "url": "https://github.com/michelle0812/cozyplug-releases/releases/download/v1.2.7/CozyPlug-1.2.7-arm64.dmg",
+      "size": 105431292,
+      "sha256": "b0c4e92dca9ec884763f612cb29e618e3a2a00b9c6c52ab50f6ac4ea93575fcd"
     },
     "x64": {
-      "url": "https://github.com/michelle0812/cozyplug-releases/releases/download/v1.2.6/CozyPlug-1.2.6-x64.dmg",
-      "size": 114947637,
-      "sha256": "83741512f94cca0918f69852e50a7f1d21034cbcde2e81b2c17fa3253218527d"
+      "url": "https://github.com/michelle0812/cozyplug-releases/releases/download/v1.2.7/CozyPlug-1.2.7-x64.dmg",
+      "size": 114943901,
+      "sha256": "3b24e1663042d0b315e2e1fac6a59116f72d71cda6201803299e3737d9dfc105"
     }
   }
 }
